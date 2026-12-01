@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Новый год без осадка: встреча с психологом Наталией Прибыловой</title>
+<meta name="description" content="Личная онлайн-встреча с психологом Наталией Прибыловой. Разберёте фразу, которая каждый год портит семейный праздник, и решите, что ответите в этот раз.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2F5479">
+<meta property="og:title" content="Новый год без осадка">
+<meta property="og:description" content="Одна личная встреча и одна фраза, которая каждый год портит вам праздник.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://shumniyvlad-cell.github.io/bez-osadka/img/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='13' r='11' fill='%23A9C8E4'/%3E%3Cpath d='M7 18a11 11 0 0 0 18 0z' fill='%23fff'/%3E%3Cpath d='M8 23h16l2 7H6z' fill='%23C4302B'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/Finlandica-700-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#phrase">К выбору фразы</a>
+
+<div class="stage" id="top">
+  <header class="hero">
+    <div class="bar">
+      <span class="bar__name">Наталия Прибылова, психолог</span>
+      <a class="bar__link" href="#formats">Форматы и цены</a>
+    </div>
+    <div class="hero__body">
+      <h1>Новый год <span class="nb">без осадка</span></h1>
+      <p class="lead">Одна личная встреча с психологом. Вы приносите фразу, которая каждый год портит вам семейный праздник, и вместе решаем, что с ней делать в этот раз.</p>
+      <div class="actions">
+        <a class="btn" href="#phrase">Выбрать свою фразу</a>
+        <a class="btn btn--line" data-tg="Здравствуйте, Наталия! Хочу записаться на встречу «Без осадка»." href="https://t.me/PribilowaNata" target="_blank" rel="noopener">Сразу записаться</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="globe">
+    <div class="globe__in" id="globe" role="img" aria-label="Снежный шар с голубым домом. На подставке написано, сколько дней осталось до Нового года">
+      <img class="globe__fallback" src="img/dom.webp" width="600" height="800" alt="" hidden>
+      <span class="globe__hint" id="hint">Потрясите шар</span>
+    </div>
+  </div>
+
+  <main class="flow">
+    <section class="pick" id="phrase" data-scene="pick">
+      <h2>Какую фразу вы услышите в этот раз?</h2>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>Выберите самую знакомую или напишите свою</legend>
+          <div class="chips" id="chips">
+            <label class="chip"><input type="radio" name="phrase" value="Ты поправилась?"><span>Ты поправилась?</span></label>
+            <label class="chip"><input type="radio" name="phrase" value="А когда внуки?"><span>А когда внуки?</span></label>
+            <label class="chip"><input type="radio" name="phrase" value="Мы для тебя всё, а ты…"><span>Мы для тебя всё, а ты…</span></label>
+            <label class="chip"><input type="radio" name="phrase" value="Замуж-то когда?"><span>Замуж-то когда?</span></label>
+            <label class="chip"><input type="radio" name="phrase" value="Опять всё не так"><span>Опять всё не так</span></label>
+            <label class="chip"><input type="radio" name="phrase" value="Тебе что, трудно?"><span>Тебе что, трудно?</span></label>
+            <label class="chip"><input type="radio" name="phrase" value="А вот у Лены дочка…"><span>А вот у Лены дочка…</span></label>
+            <label class="chip"><input type="radio" name="phrase" value="Могла бы и позвонить"><span>Могла бы и позвонить</span></label>
+          </div>
+        </fieldset>
+        <div class="own">
+          <label for="own">Своя фраза</label>
+          <input id="own" name="own" type="text" maxlength="60" autocomplete="off" placeholder="Например: «Ну ты же умная…»">
+        </div>
+
+        <div class="next" id="next" hidden>
+          <div class="scale">
+            <label for="force">Насколько она задевает, от 0 до 10</label>
+            <div class="scale__row">
+              <input id="force" type="range" min="0" max="10" step="1" value="6">
+              <output id="forceOut" for="force">6</output>
+            </div>
+          </div>
+          <fieldset>
+            <legend>Что вы слышите за этими словами?</legend>
+            <div class="heard" id="heard">
+              <label class="line"><input type="radio" name="heard" value="Со мной что-то не так"><span>Со мной что&#8209;то не так</span></label>
+              <label class="line"><input type="radio" name="heard" value="Надо нравиться всем, иначе отвергнут"><span>Надо нравиться всем, иначе отвергнут</span></label>
+              <label class="line"><input type="radio" name="heard" value="Любят только удобных"><span>Любят только удобных</span></label>
+              <label class="line"><input type="radio" name="heard" value="Любят только за пятёрки"><span>Любят только за пятёрки</span></label>
+              <label class="line"><input type="radio" name="heard" value="У меня не получится"><span>У меня не получится</span></label>
+              <label class="line"><input type="radio" name="heard" value=""><span>Пока не понимаю</span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="result" id="result" aria-live="polite" hidden>
+          <p class="result__phrase" id="rPhrase"></p>
+          <p id="rText"></p>
+          <p>А пока держите вопрос, который Наталия советует задать себе после любого замечания: <strong>«Я реагирую на настоящее или на прошлое?»</strong></p>
+          <a class="btn" id="rSend" href="https://t.me/PribilowaNata" target="_blank" rel="noopener">Прийти с этой фразой</a>
+          <p class="small">Откроется Telegram с готовым текстом. Перед отправкой его можно поправить. Сайт ваши ответы не сохраняет.</p>
+        </div>
+      </form>
+    </section>
+
+    <section class="steps" aria-labelledby="stepsT">
+      <h2 id="stepsT" data-scene="1">Что будет на встрече</h2>
+      <article class="step" data-scene="1">
+        <h3>Берём одну фразу</h3>
+        <p>Вы вспоминаете, кто и когда её говорит, и ставите оценку: насколько она задевает от 0 до 10. В конце встречи оцените её ещё раз и сравните.</p>
+      </article>
+      <article class="step" data-scene="2">
+        <h3>Смотрим, что под ней</h3>
+        <p>Наталия задаёт вопросы по технике «Падающая стрела». Слой за слоем вы доходите до мысли, от которой больно.</p>
+        <ol class="arrow" aria-label="Пример падающей стрелы">
+          <li><span id="arrowPhrase">«Ты поправилась?»</span></li>
+          <li>«Значит, я плохо выгляжу»</li>
+          <li>«Значит, со мной <span class="nb">что-то</span> не так»</li>
+        </ol>
+      </article>
+      <article class="step" data-scene="3">
+        <h3>Проживаем или разбираем</h3>
+        <p>Если вам легко представлять образы, вы мысленно возвращаетесь в ту самую сцену уже взрослым человеком и говорите то, чего тогда сказать не могли.</p>
+        <p>Если ближе логика, спокойно проверяете эту мысль вопросами и находите в ней противоречия.</p>
+      </article>
+      <article class="step" data-scene="4">
+        <h3>Готовимся к празднику</h3>
+        <p>Решаете, что ответите, о чём говорить не станете и в какой момент выйдете из-за стола. Свой ответ проговариваете вслух и ставите вторую оценку от 0 до 10.</p>
+      </article>
+    </section>
+  </main>
+</div>
+
+<div class="rest">
+  <section class="two">
+    <figure class="two__photo">
+      <img src="img/dom.webp" width="600" height="800" loading="lazy" alt="Наталия Прибылова зимой на крыльце голубого дома с вывеской «ДОМ», в красном клетчатом шарфе">
+    </figure>
+    <div class="two__text">
+      <h2>Наталия знает этот вечер с двух сторон стола</h2>
+      <p>Много лет семейные праздники заканчивались для неё одинаково:</p>
+      <blockquote>
+        <p>«Все уехали по домам, довольные собой и уверенные в собственной правоте, а ты еще долго гоняешь в мыслях…»</p>
+        <footer>Из её канала, 16 октября 2023 года</footer>
+      </blockquote>
+      <p>Всё изменилось после курса личной терапии. Теперь Наталия сама мама трёх взрослых дочерей и бабушка. Её семья живёт в разных странах, поэтому она понимает и тех, кто едет домой, и тех, кто звонит маме по видео.</p>
+    </div>
+  </section>
+
+  <div class="scarf" aria-hidden="true"></div>
+
+  <section class="formats" id="formats">
+    <h2>Можно начать с одной встречи</h2>
+    <div class="cards">
+      <article class="card card--main">
+        <h3>Одна фраза</h3>
+        <p class="price">9 000 ₽</p>
+        <p>Личная онлайн-встреча, около полутора часов.</p>
+        <ul>
+          <li>Одна фраза и одна история вокруг неё</li>
+          <li>Оценка до и после</li>
+          <li>Ваш ответ и план на праздничный вечер</li>
+        </ul>
+        <a class="btn" data-tg="Здравствуйте, Наталия! Хочу записаться на встречу «Одна фраза»." data-tg-phrase href="https://t.me/PribilowaNata" target="_blank" rel="noopener">Записаться на встречу</a>
+      </article>
+      <article class="card">
+        <h3>До и после праздника</h3>
+        <p class="price">32 000 ₽ <span>четыре встречи по 8 000 ₽</span></p>
+        <p>Когда фраз много или за одной стоит большая история.</p>
+        <ul>
+          <li>Три встречи до Нового года, раз в неделю</li>
+          <li>Четвёртая после праздников: разберёте, как всё прошло</li>
+          <li>Первая из них уже может быть «Одной фразой», тогда доплата 23 000 ₽</li>
+        </ul>
+        <a class="btn btn--dark" data-tg="Здравствуйте, Наталия! Хочу записаться на четыре встречи «До и после праздника»." data-tg-phrase href="https://t.me/PribilowaNata" target="_blank" rel="noopener">Записаться на четыре</a>
+      </article>
+    </div>
+    <div class="when">
+      <h3>Когда лучше прийти</h3>
+      <p><b>До 10 декабря</b> на одну встречу. По опыту Наталии, после такой работы психике нужно от одной до трёх недель, чтобы всё улеглось.</p>
+      <p><b>До 14 декабря</b> на четыре. Тогда три встречи раз в неделю помещаются до 31-го.</p>
+      <p>Позже тоже можно, просто времени до праздника останется меньше.</p>
+    </div>
+  </section>
+
+  <section class="honest">
+    <h2>Чего за одну встречу не случится</h2>
+    <div class="honest__grid">
+      <p>Мама не станет другой, и всё детство за полтора часа не разобрать. Наталия говорит об этом прямо: кому-то для устойчивых изменений нужны три месяца регулярной работы, кому-то несколько лет.</p>
+      <p>Здесь задача поменьше: одна фраза и один праздник. С этого удобно начать и понять, подходит ли вам такая работа.</p>
+      <p class="honest__care">Если дома вас бьют или вам угрожают, ехать на праздник необязательно. Если вы в опасности или думаете о том, чтобы причинить себе вред, звоните 112. Наталия психолог. Она не ставит диагнозы и не назначает лекарства.</p>
+    </div>
+  </section>
+
+  <section class="stories">
+    <h2>Истории клиентов</h2>
+    <div class="stories__grid">
+      <figure class="story story--wide">
+        <blockquote>«Признаюсь, было некомфортно, хотелось просто прекратить и убежать. Но Наталья очень грамотно и тонко подвела меня к тому, что я поняла, в чем моя проблема. В конце занятия я испытала спокойствие и лёгкость».</blockquote>
+        <figcaption>Ольга М., 53 года. Пришла с тревогой и страхом потерять близких, работали методом нейрокоучинга</figcaption>
+      </figure>
+      <figure class="story">
+        <blockquote>«…если раньше собирала вещи и уезжала к маме, то сейчас могу высказывать все, что меня не устраивает и при этом не бежать из дома в слезах».</blockquote>
+        <figcaption>Клиентка о ссорах с мужем. Почти год работы</figcaption>
+      </figure>
+      <figure class="story">
+        <p>Елена, 28 лет, пришла с виной и обидой на отца. После 11 встреч чувство вины ушло, а отношения с отцом начали меняться.</p>
+        <figcaption>Случай из практики, рассказывает Наталия</figcaption>
+      </figure>
+    </div>
+    <p class="small">Это личные истории. У каждого человека свой темп и свой результат.</p>
+  </section>
+
+  <section class="about">
+    <div class="about__text">
+      <h2>Кто ведёт встречу</h2>
+      <p class="about__lead">Наталия Прибылова, психолог. В профессии с 2008 года, до 2022 года работала психологом в армии, сейчас ведёт частную практику.</p>
+      <dl class="nums">
+        <div><dt>1000+</dt><dd>часов личной и групповой работы</dd></div>
+        <div><dt>250+</dt><dd>личных консультаций за 2025 год</dd></div>
+      </dl>
+      <details>
+        <summary>Образование и дипломы</summary>
+        <ul>
+          <li>Психолог, МСГИ</li>
+          <li>Кризисный психолог, АНО НИИДПО</li>
+          <li>Магистр нейрокоучинга и нейропсихологии, МАФО</li>
+          <li>Семейный психолог, институт «Смарт»</li>
+          <li>Травматерапевт, Школа 3 волны КПТ В. Яковлева</li>
+          <li>Сертификаты: КПТ, транзактный анализ, МАК, коучинг</li>
+        </ul>
+      </details>
+    </div>
+    <img class="about__photo" src="img/natalia.webp" width="800" height="632" loading="lazy" alt="Наталия Прибылова">
+  </section>
+
+  <section class="faq">
+    <h2>Перед записью</h2>
+    <details>
+      <summary>Я никуда не еду, мама придёт ко мне. Подойдёт?</summary>
+      <p>Да. И если вы созваниваетесь с семьёй по видео из другой страны, тоже. Важна сама фраза, а где вы её услышите, не так важно.</p>
+    </details>
+    <details>
+      <summary>Мама к психологу не пойдёт. Есть ли смысл идти мне?</summary>
+      <p>Да. Семья похожа на часовой механизм: бывает достаточно починить одну деталь. Когда по-другому реагирует один человек, меняется и общение вокруг него. Как поведёт себя мама, обещать нельзя.</p>
+    </details>
+    <details>
+      <summary>Придётся обвинять родителей?</summary>
+      <p>Нет. Родители любили нас как могли. Такая работа ведёт к пониманию и принятию, осуждать никого не нужно.</p>
+    </details>
+    <details>
+      <summary>Меня задевает не мама, а свекровь, отец или сестра</summary>
+      <p>Приходите с их фразой. Ход встречи будет тем же. Мужчинам тоже можно.</p>
+    </details>
+    <details>
+      <summary>Как записаться и оплатить?</summary>
+      <p>Напишите Наталии в Telegram. Там же договоритесь о времени и оплате.</p>
+    </details>
+  </section>
+
+  <section class="final">
+    <h2>С какой фразой придёте вы?</h2>
+    <div class="actions">
+      <a class="btn" data-tg="Здравствуйте, Наталия! Хочу записаться на встречу «Без осадка»." data-tg-phrase href="https://t.me/PribilowaNata" target="_blank" rel="noopener">Написать Наталии</a>
+      <a class="btn btn--line" href="shpargalka/">Шпаргалка на праздник</a>
+    </div>
+    <p>Шпаргалка бесплатная. Сохраните её в телефон и откройте, когда захочется выйти из-за стола.</p>
+  </section>
+
+  <footer class="foot">
+    <p>Наталия Прибылова, психолог</p>
+    <p><a href="https://t.me/Natali_coach_7" target="_blank" rel="noopener">Канал в Telegram</a> <a href="https://t.me/PribilowaNata" target="_blank" rel="noopener">Личные сообщения</a></p>
+  </footer>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
